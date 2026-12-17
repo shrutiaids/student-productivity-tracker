@@ -1,0 +1,34 @@
+{
+    "study_sessions": [
+        {
+            "subject": "shruti",
+            "hours": 2.0,
+            "date": "2026-12-16"
+        },
+        {
+            "subject": "dsa",
+            "hours": 2.0,
+            "date": "2026-12-16"
+        },
+        {
+            "subject": "oop",
+            "hours": 1.0,
+            "date": "2026-12-16"
+        },
+        {
+            "subject": "os",
+            "hours": 1.0,
+            "date": "2026-12-16"
+        },
+        {
+            "subject": "os",
+            "hours": 1.0,
+            "date": "2026-12-16"
+        },
+        {
+            "subject": "os",
+            "hours": 1.0,
+            "date": "2026-12-16"
+        }
+    ]
+}
